@@ -1,0 +1,58 @@
+name: money_talks
+description: "A beautiful and minimalistic budget planner app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  provider: ^6.1.2
+
+  # Local Database
+  sqflite: ^2.4.1
+  path_provider: ^2.1.5
+
+  # Charts
+  fl_chart: ^0.70.2
+
+  # Date formatting
+  intl: ^0.20.2
+
+  # (Optional) For better performance or additional features
+  # flutter_native_splash: ^2.4.3   # если хотите splash screen
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+  # Launcher icon generator
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  # Assets (иконки, шрифты)
+  assets:
+    - assets/icon/app_icon.png   # Убедитесь, что файл существует
+
+# ======================================================
+# Настройка иконок приложения
+# ======================================================
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  # Для адаптивных иконок на Android (закомментируйте, если не нужно):
+  # adaptive_icon_background: "#FFFFFF"
+  # adaptive_icon_foreground: "assets/icon/foreground.png"
